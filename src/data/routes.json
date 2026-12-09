@@ -1,0 +1,948 @@
+[
+ {
+  "originId": "shinjuku",
+  "stationId": "takaosanguchi",
+  "fare": 410,
+  "minutes": 50,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "takaosanguchi",
+  "fare": 580,
+  "minutes": 75,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "mitake",
+  "fare": 1170,
+  "minutes": 90,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "mitake",
+  "fare": 1250,
+  "minutes": 110,
+  "transfers": 3,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "okutama",
+  "fare": 1300,
+  "minutes": 110,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "musashiitsukaichi",
+  "fare": 990,
+  "minutes": 75,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "musashiitsukaichi",
+  "fare": 1100,
+  "minutes": 95,
+  "transfers": 3,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "ome",
+  "fare": 900,
+  "minutes": 65,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "ome",
+  "fare": 1000,
+  "minutes": 85,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "takahatafudo",
+  "fare": 330,
+  "minutes": 35,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "takahatafudo",
+  "fare": 500,
+  "minutes": 60,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "chofu",
+  "fare": 270,
+  "minutes": 40,
+  "transfers": 1,
+  "modes": [
+   "train",
+   "bus"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "chofu",
+  "fare": 440,
+  "minutes": 60,
+  "transfers": 2,
+  "modes": [
+   "train",
+   "bus"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "todoroki",
+  "fare": 400,
+  "minutes": 40,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "todoroki",
+  "fare": 480,
+  "minutes": 55,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "shibamata",
+  "fare": 500,
+  "minutes": 50,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "shibamata",
+  "fare": 450,
+  "minutes": 35,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kasairinkaikoen",
+  "fare": 400,
+  "minutes": 40,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kasairinkaikoen",
+  "fare": 360,
+  "minutes": 40,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kiyosumishirakawa",
+  "fare": 280,
+  "minutes": 25,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kiyosumishirakawa",
+  "fare": 320,
+  "minutes": 30,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "nippori",
+  "fare": 210,
+  "minutes": 25,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "nippori",
+  "fare": 150,
+  "minutes": 6,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kichijoji",
+  "fare": 230,
+  "minutes": 15,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kichijoji",
+  "fare": 330,
+  "minutes": 35,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kokubunji",
+  "fare": 240,
+  "minutes": 25,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kokubunji",
+  "fare": 350,
+  "minutes": 45,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "fuchu",
+  "fare": 290,
+  "minutes": 25,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "fuchu",
+  "fare": 460,
+  "minutes": 50,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "nishitachikawa",
+  "fare": 480,
+  "minutes": 35,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "nishitachikawa",
+  "fare": 580,
+  "minutes": 55,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "asakusa",
+  "fare": 380,
+  "minutes": 30,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "asakusa",
+  "fare": 330,
+  "minutes": 25,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kamakura",
+  "fare": 950,
+  "minutes": 60,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kamakura",
+  "fare": 1000,
+  "minutes": 75,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kitakamakura",
+  "fare": 950,
+  "minutes": 55,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kitakamakura",
+  "fare": 1000,
+  "minutes": 70,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "katasenoshima",
+  "fare": 660,
+  "minutes": 70,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "katasenoshima",
+  "fare": 830,
+  "minutes": 90,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "zushi",
+  "fare": 1000,
+  "minutes": 65,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "zushi",
+  "fare": 1100,
+  "minutes": 80,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "yokosukachuo",
+  "fare": 830,
+  "minutes": 70,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "yokosukachuo",
+  "fare": 830,
+  "minutes": 65,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "misakiguchi",
+  "fare": 960,
+  "minutes": 100,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "misakiguchi",
+  "fare": 960,
+  "minutes": 100,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "uraga",
+  "fare": 900,
+  "minutes": 95,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "uraga",
+  "fare": 900,
+  "minutes": 95,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "motomachichukagai",
+  "fare": 480,
+  "minutes": 40,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "motomachichukagai",
+  "fare": 560,
+  "minutes": 55,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "hakoneyumoto",
+  "fare": 1220,
+  "minutes": 115,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "odawara",
+  "fare": 900,
+  "minutes": 95,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "odawara",
+  "fare": 1070,
+  "minutes": 110,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "manazuru",
+  "fare": 1100,
+  "minutes": 115,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "oiso",
+  "fare": 1280,
+  "minutes": 80,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "oiso",
+  "fare": 1280,
+  "minutes": 90,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "isehara",
+  "fare": 600,
+  "minutes": 90,
+  "transfers": 1,
+  "modes": [
+   "train",
+   "bus"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "isehara",
+  "fare": 770,
+  "minutes": 110,
+  "transfers": 2,
+  "modes": [
+   "train",
+   "bus"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "fujino",
+  "fare": 860,
+  "minutes": 70,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "fujino",
+  "fare": 950,
+  "minutes": 90,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "sagamiko",
+  "fare": 770,
+  "minutes": 65,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "sagamiko",
+  "fare": 860,
+  "minutes": 85,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kawagoe",
+  "fare": 760,
+  "minutes": 55,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kawagoe",
+  "fare": 660,
+  "minutes": 50,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "seibuchichibu",
+  "fare": 970,
+  "minutes": 120,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "seibuchichibu",
+  "fare": 970,
+  "minutes": 110,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "hanno",
+  "fare": 650,
+  "minutes": 70,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "hanno",
+  "fare": 650,
+  "minutes": 60,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "koma",
+  "fare": 730,
+  "minutes": 75,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "koma",
+  "fare": 730,
+  "minutes": 65,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "musashiranzan",
+  "fare": 890,
+  "minutes": 85,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "musashiranzan",
+  "fare": 890,
+  "minutes": 75,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "omiya",
+  "fare": 580,
+  "minutes": 30,
+  "transfers": 0,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "omiya",
+  "fare": 470,
+  "minutes": 30,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "iwatsuki",
+  "fare": 780,
+  "minutes": 55,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "iwatsuki",
+  "fare": 670,
+  "minutes": 50,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "ogawamachi",
+  "fare": 1030,
+  "minutes": 90,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "ogawamachi",
+  "fare": 1030,
+  "minutes": 80,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "gyoda",
+  "fare": 1170,
+  "minutes": 85,
+  "transfers": 1,
+  "modes": [
+   "train",
+   "bus"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "gyoda",
+  "fare": 990,
+  "minutes": 80,
+  "transfers": 2,
+  "modes": [
+   "train",
+   "bus"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "narita",
+  "fare": 1070,
+  "minutes": 80,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "narita",
+  "fare": 980,
+  "minutes": 65,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "keiseisakura",
+  "fare": 910,
+  "minutes": 75,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "keiseisakura",
+  "fare": 850,
+  "minutes": 60,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "kisarazu",
+  "fare": 1340,
+  "minutes": 85,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "kisarazu",
+  "fare": 1250,
+  "minutes": 80,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "tsukuba",
+  "fare": 1420,
+  "minutes": 75,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "tsukuba",
+  "fare": 1380,
+  "minutes": 65,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "tochigi",
+  "fare": 1690,
+  "minutes": 115,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "tochigi",
+  "fare": 1690,
+  "minutes": 100,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "tatebayashi",
+  "fare": 1130,
+  "minutes": 100,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "tatebayashi",
+  "fare": 1070,
+  "minutes": 85,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "otsuki",
+  "fare": 1280,
+  "minutes": 85,
+  "transfers": 1,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "komagome",
+  "stationId": "otsuki",
+  "fare": 1280,
+  "minutes": 100,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ },
+ {
+  "originId": "shinjuku",
+  "stationId": "katsunumabudokyo",
+  "fare": 1690,
+  "minutes": 110,
+  "transfers": 2,
+  "modes": [
+   "train"
+  ]
+ }
+]

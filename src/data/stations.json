@@ -1,0 +1,1130 @@
+[
+ {
+  "id": "takaosanguchi",
+  "name": "高尾山口",
+  "area": "東京・八王子",
+  "lat": 35.6325,
+  "lng": 139.2696,
+  "tags": [
+   "sightseeing",
+   "activity"
+  ],
+  "walking": "high",
+  "hiddenGem": 2,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "高尾山",
+   "薬王院",
+   "とろろそば"
+  ],
+  "description": "都心から1時間ほどで登れる身近な山。ケーブルカーやリフトもあり、体力に合わせて歩く距離を選べる。山頂からは晴れた日に富士山も見える。",
+  "seasonalNote": "秋は紅葉の名所。休日はかなり混むので朝早めがおすすめ。"
+ },
+ {
+  "id": "mitake",
+  "name": "御嶽",
+  "area": "東京・青梅",
+  "lat": 35.8017,
+  "lng": 139.1828,
+  "tags": [
+   "sightseeing",
+   "activity"
+  ],
+  "walking": "high",
+  "hiddenGem": 6,
+  "seasons": [
+   "summer",
+   "autumn"
+  ],
+  "highlights": [
+   "武蔵御嶽神社",
+   "御岳渓谷",
+   "玉堂美術館"
+  ],
+  "description": "多摩川の上流、清流沿いの遊歩道が気持ちいい駅。ケーブルカーで御岳山に上がれば、山上の宿坊集落と古い神社がある。",
+  "seasonalNote": "秋の渓谷の紅葉と、夏の川辺の涼しさがおすすめ。"
+ },
+ {
+  "id": "okutama",
+  "name": "奥多摩",
+  "area": "東京・奥多摩",
+  "lat": 35.8094,
+  "lng": 139.0967,
+  "tags": [
+   "sightseeing",
+   "activity"
+  ],
+  "walking": "high",
+  "hiddenGem": 6,
+  "seasons": [
+   "summer",
+   "autumn"
+  ],
+  "highlights": [
+   "氷川渓谷",
+   "奥多摩湖（バス）",
+   "日原鍾乳洞（バス）"
+  ],
+  "description": "東京都とは思えない山あいの終着駅。駅前から渓谷の遊歩道に下りられ、バスで奥多摩湖や鍾乳洞へも行ける。",
+  "seasonalNote": "夏の鍾乳洞はひんやり涼しい。"
+ },
+ {
+  "id": "musashiitsukaichi",
+  "name": "武蔵五日市",
+  "area": "東京・あきる野",
+  "lat": 35.7317,
+  "lng": 139.2244,
+  "tags": [
+   "activity",
+   "sightseeing"
+  ],
+  "walking": "high",
+  "hiddenGem": 7,
+  "seasons": [
+   "summer",
+   "autumn"
+  ],
+  "highlights": [
+   "秋川渓谷",
+   "払沢の滝（バス）",
+   "瀬音の湯（バス）"
+  ],
+  "description": "秋川渓谷の玄関口。河原遊びや渓谷沿いの散歩ができ、バスで滝や日帰り温泉にも足を延ばせる。",
+  "seasonalNote": "夏は川遊び、秋は渓谷の紅葉。"
+ },
+ {
+  "id": "ome",
+  "name": "青梅",
+  "area": "東京・青梅",
+  "lat": 35.79,
+  "lng": 139.2583,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 7,
+  "seasons": [
+   "spring"
+  ],
+  "highlights": [
+   "昭和レトロな街並み",
+   "青梅鉄道公園",
+   "塩船観音寺"
+  ],
+  "description": "昭和の映画看板が残る、懐かしい雰囲気の街。駅近くの丘には蒸気機関車が並ぶ鉄道公園がある。",
+  "seasonalNote": "春は梅、塩船観音寺のつつじ（4〜5月）。"
+ },
+ {
+  "id": "takahatafudo",
+  "name": "高幡不動",
+  "area": "東京・日野",
+  "lat": 35.6626,
+  "lng": 139.413,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 6,
+  "seasons": [
+   "summer",
+   "autumn"
+  ],
+  "highlights": [
+   "高幡不動尊金剛寺",
+   "山内八十八ヶ所巡り",
+   "多摩動物公園（1駅）"
+  ],
+  "description": "関東三大不動のひとつ。裏山には小さな仏像をめぐる散策路があり、ちょっとしたハイキング気分になれる。",
+  "seasonalNote": "6月のあじさい祭りが見ごろ。"
+ },
+ {
+  "id": "chofu",
+  "name": "調布",
+  "area": "東京・調布",
+  "lat": 35.6518,
+  "lng": 139.5444,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 5,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "深大寺",
+   "深大寺そば",
+   "神代植物公園"
+  ],
+  "description": "駅からバスで深大寺へ。門前にそば屋が並び、隣の神代植物公園でバラや温室を見られる。",
+  "seasonalNote": "春と秋はバラフェスタ。"
+ },
+ {
+  "id": "todoroki",
+  "name": "等々力",
+  "area": "東京・世田谷",
+  "lat": 35.6084,
+  "lng": 139.6477,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 6,
+  "seasons": [
+   "summer"
+  ],
+  "highlights": [
+   "等々力渓谷",
+   "等々力不動尊",
+   "渓谷沿いの茶屋"
+  ],
+  "description": "住宅街のすぐ下に、緑に包まれた渓谷が隠れている。駅から数分で別世界の遊歩道を歩ける。",
+  "seasonalNote": "夏でも木陰で涼しい。"
+ },
+ {
+  "id": "shibamata",
+  "name": "柴又",
+  "area": "東京・葛飾",
+  "lat": 35.7567,
+  "lng": 139.8728,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "low",
+  "hiddenGem": 4,
+  "seasons": [
+   "spring"
+  ],
+  "highlights": [
+   "柴又帝釈天",
+   "寅さん記念館",
+   "草だんご"
+  ],
+  "description": "映画『男はつらいよ』の舞台。参道に老舗のだんご屋が並び、江戸川の土手まで歩いて下町の空気を楽しめる。",
+  "seasonalNote": "春は江戸川の土手の桜。"
+ },
+ {
+  "id": "kasairinkaikoen",
+  "name": "葛西臨海公園",
+  "area": "東京・江戸川",
+  "lat": 35.644,
+  "lng": 139.8616,
+  "tags": [
+   "activity",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 4,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "葛西臨海水族園",
+   "大観覧車",
+   "海辺の散歩"
+  ],
+  "description": "東京湾に面した広い公園。水族園のマグロの大水槽や、観覧車からの湾岸の眺めが楽しめる。"
+ },
+ {
+  "id": "kiyosumishirakawa",
+  "name": "清澄白河",
+  "area": "東京・江東",
+  "lat": 35.6821,
+  "lng": 139.7988,
+  "tags": [
+   "food",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 5,
+  "seasons": [],
+  "highlights": [
+   "清澄庭園",
+   "東京都現代美術館",
+   "焙煎所のカフェ"
+  ],
+  "description": "倉庫を改装したカフェやギャラリーが点在する街。回遊式の清澄庭園で池の周りをのんびり歩ける。"
+ },
+ {
+  "id": "nippori",
+  "name": "日暮里",
+  "area": "東京・荒川",
+  "lat": 35.7281,
+  "lng": 139.771,
+  "tags": [
+   "food",
+   "sightseeing"
+  ],
+  "walking": "high",
+  "hiddenGem": 5,
+  "seasons": [],
+  "highlights": [
+   "谷中銀座",
+   "夕やけだんだん",
+   "谷中霊園"
+  ],
+  "description": "駅から歩いて谷中の古い街並みへ。商店街の食べ歩きと、寺の多い路地歩きが楽しい。"
+ },
+ {
+  "id": "kichijoji",
+  "name": "吉祥寺",
+  "area": "東京・武蔵野",
+  "lat": 35.703,
+  "lng": 139.5797,
+  "tags": [
+   "food",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 2,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "井の頭恩賜公園",
+   "ハモニカ横丁",
+   "雑貨店めぐり"
+  ],
+  "description": "公園と商店街がそろった人気の街。井の頭池のボートと、路地の小さな店めぐりが定番。",
+  "seasonalNote": "春は池の周りの桜。"
+ },
+ {
+  "id": "kokubunji",
+  "name": "国分寺",
+  "area": "東京・国分寺",
+  "lat": 35.7003,
+  "lng": 139.48,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 7,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "お鷹の道・真姿の池湧水群",
+   "殿ヶ谷戸庭園",
+   "武蔵国分寺跡"
+  ],
+  "description": "湧き水の流れる小道が残る、静かな散歩向きの街。駅前の庭園は斜面を生かした回遊式。",
+  "seasonalNote": "秋の殿ヶ谷戸庭園の紅葉。"
+ },
+ {
+  "id": "fuchu",
+  "name": "府中",
+  "area": "東京・府中",
+  "lat": 35.6721,
+  "lng": 139.4799,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "low",
+  "hiddenGem": 6,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "大國魂神社",
+   "馬場大門のケヤキ並木",
+   "府中市郷土の森博物館（バス）"
+  ],
+  "description": "武蔵国の国府が置かれた古い街。駅前から続くケヤキ並木の先に大きな神社がある。",
+  "seasonalNote": "5月のくらやみ祭は大にぎわい。"
+ },
+ {
+  "id": "nishitachikawa",
+  "name": "西立川",
+  "area": "東京・立川",
+  "lat": 35.7069,
+  "lng": 139.3936,
+  "tags": [
+   "activity",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 3,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "国営昭和記念公園",
+   "サイクリング",
+   "季節の花畑"
+  ],
+  "description": "駅の目の前が広大な昭和記念公園。レンタサイクルで一周したり、季節の花畑を見たりできる。",
+  "seasonalNote": "春のチューリップ、秋のイチョウ並木とコスモス。"
+ },
+ {
+  "id": "asakusa",
+  "name": "浅草",
+  "area": "東京・台東",
+  "lat": 35.7118,
+  "lng": 139.7966,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 0,
+  "seasons": [
+   "spring",
+   "winter"
+  ],
+  "highlights": [
+   "浅草寺",
+   "仲見世通り",
+   "隅田川クルーズ"
+  ],
+  "description": "東京を代表する観光地。雷門から仲見世を抜けて浅草寺へ。混雑は覚悟のうえで、定番を楽しみたい日に。"
+ },
+ {
+  "id": "kamakura",
+  "name": "鎌倉",
+  "area": "神奈川・鎌倉",
+  "lat": 35.319,
+  "lng": 139.5507,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "high",
+  "hiddenGem": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "highlights": [
+   "鶴岡八幡宮",
+   "小町通り",
+   "長谷の大仏（江ノ電）"
+  ],
+  "description": "寺社と海がそろった古都。小町通りの食べ歩きから八幡宮へ、江ノ電で大仏や海辺にも行ける。",
+  "seasonalNote": "6月はあじさい寺が見ごろ。休日は非常に混む。"
+ },
+ {
+  "id": "kitakamakura",
+  "name": "北鎌倉",
+  "area": "神奈川・鎌倉",
+  "lat": 35.3372,
+  "lng": 139.5461,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "high",
+  "hiddenGem": 4,
+  "seasons": [
+   "summer",
+   "autumn"
+  ],
+  "highlights": [
+   "円覚寺",
+   "明月院",
+   "建長寺"
+  ],
+  "description": "禅寺が並ぶ静かな谷戸の駅。鎌倉駅まで寺めぐりをしながら歩いて抜けられる。",
+  "seasonalNote": "6月の明月院のあじさい。"
+ },
+ {
+  "id": "katasenoshima",
+  "name": "片瀬江ノ島",
+  "area": "神奈川・藤沢",
+  "lat": 35.3091,
+  "lng": 139.4831,
+  "tags": [
+   "sightseeing",
+   "food",
+   "activity"
+  ],
+  "walking": "high",
+  "hiddenGem": 2,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "highlights": [
+   "江の島",
+   "江の島岩屋",
+   "しらす丼"
+  ],
+  "description": "橋を渡って江の島へ。坂と階段の島を登り、展望灯台や海の洞窟をめぐれる。",
+  "seasonalNote": "春〜秋は生しらすの季節。"
+ },
+ {
+  "id": "zushi",
+  "name": "逗子",
+  "area": "神奈川・逗子",
+  "lat": 35.2965,
+  "lng": 139.5785,
+  "tags": [
+   "activity",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 6,
+  "seasons": [
+   "summer"
+  ],
+  "highlights": [
+   "逗子海岸",
+   "披露山公園",
+   "葉山の海辺（バス）"
+  ],
+  "description": "落ち着いた海辺の街。逗子海岸を散歩し、バスで葉山の海辺へ足を延ばすのもいい。",
+  "seasonalNote": "夏は海水浴場がにぎわう。"
+ },
+ {
+  "id": "yokosukachuo",
+  "name": "横須賀中央",
+  "area": "神奈川・横須賀",
+  "lat": 35.2786,
+  "lng": 139.6704,
+  "tags": [
+   "food",
+   "sightseeing",
+   "activity"
+  ],
+  "walking": "mid",
+  "hiddenGem": 6,
+  "seasons": [],
+  "highlights": [
+   "猿島（フェリー）",
+   "ヨコスカネイビーバーガー",
+   "三笠公園"
+  ],
+  "description": "軍港の街。フェリーで無人島の猿島に渡り、要塞跡の残る島を探検できる。"
+ },
+ {
+  "id": "misakiguchi",
+  "name": "三崎口",
+  "area": "神奈川・三浦",
+  "lat": 35.1774,
+  "lng": 139.6328,
+  "tags": [
+   "food",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 6,
+  "seasons": [],
+  "highlights": [
+   "三崎港のまぐろ",
+   "城ヶ島（バス）",
+   "油壺"
+  ],
+  "description": "三浦半島の先端。バスで三崎港へ行き、まぐろ料理と城ヶ島の海岸歩きを楽しめる。"
+ },
+ {
+  "id": "uraga",
+  "name": "浦賀",
+  "area": "神奈川・横須賀",
+  "lat": 35.2509,
+  "lng": 139.7151,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 9,
+  "seasons": [],
+  "highlights": [
+   "浦賀の渡し",
+   "東叶神社",
+   "ペリー記念館（バス）"
+  ],
+  "description": "ペリー来航の地。小さな渡し船で湾を渡り、港町の路地や神社をめぐる静かな旅。"
+ },
+ {
+  "id": "motomachichukagai",
+  "name": "元町・中華街",
+  "area": "神奈川・横浜",
+  "lat": 35.4428,
+  "lng": 139.6497,
+  "tags": [
+   "food",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 1,
+  "seasons": [
+   "winter"
+  ],
+  "highlights": [
+   "横浜中華街",
+   "山下公園",
+   "港の見える丘公園"
+  ],
+  "description": "中華街の食べ歩きと、海沿いの公園散歩がセットで楽しめる。",
+  "seasonalNote": "冬はみなとみらいのイルミネーション。"
+ },
+ {
+  "id": "hakoneyumoto",
+  "name": "箱根湯本",
+  "area": "神奈川・箱根",
+  "lat": 35.2329,
+  "lng": 139.1048,
+  "tags": [
+   "sightseeing",
+   "food",
+   "activity"
+  ],
+  "walking": "mid",
+  "hiddenGem": 1,
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "highlights": [
+   "日帰り温泉",
+   "湯本の温泉街",
+   "早雲寺"
+  ],
+  "description": "箱根の入口の温泉街。駅周辺に日帰り温泉が多く、商店街で温泉まんじゅうを食べ歩ける。",
+  "seasonalNote": "寒い時期の温泉は格別。"
+ },
+ {
+  "id": "odawara",
+  "name": "小田原",
+  "area": "神奈川・小田原",
+  "lat": 35.2564,
+  "lng": 139.1551,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 3,
+  "seasons": [
+   "spring"
+  ],
+  "highlights": [
+   "小田原城",
+   "かまぼこ通り",
+   "早川漁港の海鮮"
+  ],
+  "description": "城下町と漁港の街。天守閣に登ったあと、かまぼこ屋めぐりや漁港の海鮮丼を楽しめる。",
+  "seasonalNote": "春は小田原城の桜。"
+ },
+ {
+  "id": "manazuru",
+  "name": "真鶴",
+  "area": "神奈川・真鶴",
+  "lat": 35.1583,
+  "lng": 139.1398,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "high",
+  "hiddenGem": 8,
+  "seasons": [
+   "summer"
+  ],
+  "highlights": [
+   "真鶴半島・三ツ石",
+   "魚市場の食堂",
+   "中川一政美術館"
+  ],
+  "description": "小さな港町。原生林の残る半島を歩いて海岸の三ツ石へ。港の食堂で地魚を味わえる。",
+  "seasonalNote": "夏は岩場の磯遊び。"
+ },
+ {
+  "id": "oiso",
+  "name": "大磯",
+  "area": "神奈川・大磯",
+  "lat": 35.3092,
+  "lng": 139.311,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 8,
+  "seasons": [
+   "summer",
+   "winter"
+  ],
+  "highlights": [
+   "旧吉田茂邸",
+   "大磯港の漁港食堂",
+   "照ヶ崎海岸"
+  ],
+  "description": "明治の政財界人の別荘地。邸宅と庭園を見て、港で地魚の定食を食べる落ち着いた旅。",
+  "seasonalNote": "冬は空気が澄んで海越しの富士山が見える。"
+ },
+ {
+  "id": "isehara",
+  "name": "伊勢原",
+  "area": "神奈川・伊勢原",
+  "lat": 35.3955,
+  "lng": 139.3141,
+  "tags": [
+   "sightseeing",
+   "activity"
+  ],
+  "walking": "high",
+  "hiddenGem": 6,
+  "seasons": [
+   "autumn"
+  ],
+  "highlights": [
+   "大山阿夫利神社",
+   "大山ケーブルカー",
+   "豆腐料理"
+  ],
+  "description": "駅からバスで大山へ。ケーブルカーで上がった神社からは相模湾まで見渡せる。",
+  "seasonalNote": "秋の大山寺の紅葉とライトアップ。"
+ },
+ {
+  "id": "fujino",
+  "name": "藤野",
+  "area": "神奈川・相模原",
+  "lat": 35.6136,
+  "lng": 139.1442,
+  "tags": [
+   "activity",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 9,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "芸術の道",
+   "陣馬山登山口",
+   "里山の工房めぐり"
+  ],
+  "description": "山あいの芸術の里。野外に作品が点在する道を歩き、小さな工房やカフェに立ち寄れる。"
+ },
+ {
+  "id": "sagamiko",
+  "name": "相模湖",
+  "area": "神奈川・相模原",
+  "lat": 35.6147,
+  "lng": 139.1886,
+  "tags": [
+   "activity"
+  ],
+  "walking": "mid",
+  "hiddenGem": 7,
+  "seasons": [
+   "summer",
+   "winter"
+  ],
+  "highlights": [
+   "相模湖のボート",
+   "さがみ湖リゾート（バス）",
+   "石老山"
+  ],
+  "description": "湖畔でボートに乗ったり、遊園地で遊んだりできる。山歩き派は石老山へ。",
+  "seasonalNote": "冬は遊園地のイルミネーション。"
+ },
+ {
+  "id": "kawagoe",
+  "name": "川越",
+  "area": "埼玉・川越",
+  "lat": 35.9078,
+  "lng": 139.4825,
+  "tags": [
+   "food",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 1,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "蔵造りの町並み",
+   "時の鐘",
+   "菓子屋横丁"
+  ],
+  "description": "小江戸と呼ばれる蔵の街。食べ歩きと古い町並みの散策が楽しい。休日はかなり混む。"
+ },
+ {
+  "id": "seibuchichibu",
+  "name": "西武秩父",
+  "area": "埼玉・秩父",
+  "lat": 35.99,
+  "lng": 139.0828,
+  "tags": [
+   "sightseeing",
+   "food",
+   "activity"
+  ],
+  "walking": "mid",
+  "hiddenGem": 4,
+  "seasons": [
+   "spring",
+   "winter"
+  ],
+  "highlights": [
+   "秩父神社",
+   "羊山公園の芝桜",
+   "駅前の温泉 祭の湯"
+  ],
+  "description": "山に囲まれた秩父盆地の中心。神社や商店街を歩き、駅前の温泉で締められる。",
+  "seasonalNote": "4〜5月の芝桜、12月の秩父夜祭。"
+ },
+ {
+  "id": "hanno",
+  "name": "飯能",
+  "area": "埼玉・飯能",
+  "lat": 35.851,
+  "lng": 139.3189,
+  "tags": [
+   "activity",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 7,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "天覧山",
+   "飯能河原",
+   "ムーミンバレーパーク（バス）"
+  ],
+  "description": "駅から歩いて低山の天覧山や河原へ行ける。バスで湖畔のムーミンバレーパークにも。"
+ },
+ {
+  "id": "koma",
+  "name": "高麗",
+  "area": "埼玉・日高",
+  "lat": 35.8838,
+  "lng": 139.3383,
+  "tags": [
+   "sightseeing",
+   "activity"
+  ],
+  "walking": "mid",
+  "hiddenGem": 7,
+  "seasons": [
+   "autumn"
+  ],
+  "highlights": [
+   "巾着田",
+   "高麗神社",
+   "日和田山"
+  ],
+  "description": "川が大きく曲がる巾着田の里。のどかな田園と、渡来人ゆかりの神社をめぐれる。",
+  "seasonalNote": "9月下旬の曼珠沙華の群生は圧巻。"
+ },
+ {
+  "id": "musashiranzan",
+  "name": "武蔵嵐山",
+  "area": "埼玉・嵐山",
+  "lat": 36.0544,
+  "lng": 139.3262,
+  "tags": [
+   "activity",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 8,
+  "seasons": [
+   "summer",
+   "autumn"
+  ],
+  "highlights": [
+   "嵐山渓谷",
+   "槻川の河原",
+   "菅谷館跡"
+  ],
+  "description": "京都の嵐山に似ていることから名付けられた渓谷。河原でバーベキューや川遊びができる。",
+  "seasonalNote": "秋は渓谷の紅葉。"
+ },
+ {
+  "id": "omiya",
+  "name": "大宮",
+  "area": "埼玉・さいたま",
+  "lat": 35.9064,
+  "lng": 139.6237,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "low",
+  "hiddenGem": 4,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "武蔵一宮 氷川神社",
+   "氷川参道",
+   "鉄道博物館（ニューシャトル）"
+  ],
+  "description": "約2kmの長い参道の先に大きな神社。鉄道博物館も近く、雨の日にも行きやすい。",
+  "seasonalNote": "春は大宮公園の桜。"
+ },
+ {
+  "id": "iwatsuki",
+  "name": "岩槻",
+  "area": "埼玉・さいたま",
+  "lat": 35.95,
+  "lng": 139.6936,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 8,
+  "seasons": [
+   "spring"
+  ],
+  "highlights": [
+   "岩槻人形博物館",
+   "人形のまち",
+   "岩槻城址公園"
+  ],
+  "description": "ひな人形の産地として知られる人形のまち。人形の博物館と工房の店をめぐれる。",
+  "seasonalNote": "2〜3月はまちじゅうにひな人形が飾られる。"
+ },
+ {
+  "id": "ogawamachi",
+  "name": "小川町",
+  "area": "埼玉・小川",
+  "lat": 36.0565,
+  "lng": 139.261,
+  "tags": [
+   "sightseeing",
+   "activity",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 9,
+  "seasons": [],
+  "highlights": [
+   "和紙の手すき体験",
+   "酒蔵めぐり",
+   "仙元山"
+  ],
+  "description": "和紙と酒造りの町。手すき和紙の体験ができ、酒蔵で試飲も楽しめる。"
+ },
+ {
+  "id": "gyoda",
+  "name": "行田",
+  "area": "埼玉・行田",
+  "lat": 36.1386,
+  "lng": 139.4556,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 8,
+  "seasons": [
+   "summer"
+  ],
+  "highlights": [
+   "古代蓮の里",
+   "さきたま古墳群",
+   "ゼリーフライ"
+  ],
+  "description": "古墳と城の町。バスで古墳群や古代蓮の里をめぐり、ご当地のゼリーフライを味わえる。",
+  "seasonalNote": "6〜8月は古代蓮と田んぼアート。"
+ },
+ {
+  "id": "narita",
+  "name": "成田",
+  "area": "千葉・成田",
+  "lat": 35.7766,
+  "lng": 140.3183,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 2,
+  "seasons": [
+   "winter"
+  ],
+  "highlights": [
+   "成田山新勝寺",
+   "表参道のうなぎ",
+   "成田山公園"
+  ],
+  "description": "大きな寺へ続く表参道に、うなぎ屋や老舗が並ぶ。境内の奥の公園は意外と静か。",
+  "seasonalNote": "初詣の時期は非常に混む。"
+ },
+ {
+  "id": "keiseisakura",
+  "name": "京成佐倉",
+  "area": "千葉・佐倉",
+  "lat": 35.7234,
+  "lng": 140.2238,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 8,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "国立歴史民俗博物館",
+   "武家屋敷通り",
+   "佐倉ふるさと広場の風車"
+  ],
+  "description": "城下町の面影が残る街。大きな歴史博物館と、武家屋敷の残る坂道を歩ける。",
+  "seasonalNote": "4月は風車の周りにチューリップが咲く。"
+ },
+ {
+  "id": "kisarazu",
+  "name": "木更津",
+  "area": "千葉・木更津",
+  "lat": 35.3817,
+  "lng": 139.9248,
+  "tags": [
+   "food",
+   "activity"
+  ],
+  "walking": "mid",
+  "hiddenGem": 6,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "highlights": [
+   "潮干狩り",
+   "中の島大橋",
+   "港の食堂"
+  ],
+  "description": "東京湾の向こう側。日本一高い歩道橋の中の島大橋を渡り、干潟で潮干狩りができる。",
+  "seasonalNote": "春〜初夏は潮干狩りの季節。"
+ },
+ {
+  "id": "tsukuba",
+  "name": "つくば",
+  "area": "茨城・つくば",
+  "lat": 36.0825,
+  "lng": 140.1117,
+  "tags": [
+   "sightseeing",
+   "activity"
+  ],
+  "walking": "mid",
+  "hiddenGem": 5,
+  "seasons": [
+   "autumn"
+  ],
+  "highlights": [
+   "筑波山（バス）",
+   "JAXA筑波宇宙センター",
+   "つくばエキスポセンター"
+  ],
+  "description": "研究学園都市。宇宙センターや科学館で学べるほか、バスで筑波山に登れる。",
+  "seasonalNote": "秋は筑波山の紅葉。"
+ },
+ {
+  "id": "tochigi",
+  "name": "栃木",
+  "area": "栃木・栃木",
+  "lat": 36.3866,
+  "lng": 139.7333,
+  "tags": [
+   "sightseeing",
+   "food"
+  ],
+  "walking": "mid",
+  "hiddenGem": 7,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "highlights": [
+   "蔵の街",
+   "巴波川の遊覧船",
+   "とちぎ山車会館"
+  ],
+  "description": "川沿いに蔵が並ぶ小江戸。舟に乗って蔵の街並みを眺められ、川越より落ち着いている。"
+ },
+ {
+  "id": "tatebayashi",
+  "name": "館林",
+  "area": "群馬・館林",
+  "lat": 36.2467,
+  "lng": 139.5422,
+  "tags": [
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 7,
+  "seasons": [
+   "spring"
+  ],
+  "highlights": [
+   "つつじが岡公園",
+   "茂林寺（分福茶釜）",
+   "館林のうどん"
+  ],
+  "description": "昔話「分福茶釜」の寺がある街。つつじの名所の公園があり、うどんも名物。",
+  "seasonalNote": "4〜5月のつつじの見ごろ。"
+ },
+ {
+  "id": "otsuki",
+  "name": "大月",
+  "area": "山梨・大月",
+  "lat": 35.6104,
+  "lng": 138.9406,
+  "tags": [
+   "activity",
+   "sightseeing"
+  ],
+  "walking": "high",
+  "hiddenGem": 7,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "岩殿山",
+   "猿橋（1駅）",
+   "富士山の眺め"
+  ],
+  "description": "山梨の東の玄関口。岩山の岩殿山から富士山を眺め、隣駅では日本三奇橋の猿橋を見られる。"
+ },
+ {
+  "id": "katsunumabudokyo",
+  "name": "勝沼ぶどう郷",
+  "area": "山梨・甲州",
+  "lat": 35.6588,
+  "lng": 138.729,
+  "tags": [
+   "food",
+   "sightseeing"
+  ],
+  "walking": "mid",
+  "hiddenGem": 6,
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "highlights": [
+   "ワイナリーめぐり",
+   "ぶどうの丘",
+   "甚六桜"
+  ],
+  "description": "ぶどう畑が広がる丘の駅。ワイナリーをめぐって試飲し、甲府盆地の景色を楽しめる。",
+  "seasonalNote": "秋はぶどう狩り、4月は桃の花と桜。"
+ }
+]
